@@ -5,7 +5,7 @@
 // Usa useEffect para cargar tareas desde la API.
 
 import React, { useEffect } from "react";
-import { fetchTasks } from "../../services/api";
+import { fetchFoods } from "../../services/api";
 import styles from "./Home.module.css";
 import { FoodForm } from "../../components/FoodForm/FoodForm";
 import { useFoodStore } from "../../store/useFoodStore";
@@ -28,7 +28,7 @@ export const Home = () => {
       setError(null);
 
       try {
-        const data = await fetchTasks(5);
+        const data = await fetchFoods(5);
         setFoods(data);
       } catch (err) {
         setError(`Error al cargar las comidas ${err}`);
