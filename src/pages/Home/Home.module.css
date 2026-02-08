@@ -1,0 +1,60 @@
+/* Estilos de Home */
+
+body {
+  background-image: url(https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/7f/57/7c/l-apero-au-petit-carougeois.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #ffffff;
+  background-color: #191919;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  padding: 5px 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.message {
+  text-align: center;
+  padding: 2rem;
+  color: #888;
+  background-color: #fafafa;
+  border-radius: 8px;
+}
+
+.error {
+  text-align: center;
+  padding: 1rem;
+  color: #f44336;
+  background-color: #ffebee;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}
